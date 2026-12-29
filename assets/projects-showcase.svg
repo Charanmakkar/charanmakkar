@@ -1,0 +1,141 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 290" width="1200" height="290" role="img" aria-label="Featured Engineering Systems: Autonomous Mobile Robot, EV BMS and Charging Station, and Digital Twin with Edge Vision">
+  <defs>
+    <linearGradient id="pBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070B14"/>
+      <stop offset="50%" stop-color="#0D1526"/>
+      <stop offset="100%" stop-color="#080D18"/>
+    </linearGradient>
+    <linearGradient id="tileBg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#111C30"/>
+      <stop offset="100%" stop-color="#0A1220"/>
+    </linearGradient>
+    <radialGradient id="cyanAura" cx="50%" cy="42%" r="48%">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#22D3EE" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="amberAura" cx="50%" cy="42%" r="48%">
+      <stop offset="0%" stop-color="#F59E0B" stop-opacity="0.20"/>
+      <stop offset="100%" stop-color="#F59E0B" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="greenAura" cx="50%" cy="42%" r="48%">
+      <stop offset="0%" stop-color="#10B981" stop-opacity="0.20"/>
+      <stop offset="100%" stop-color="#10B981" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="showcaseClip">
+      <rect x="0" y="0" width="1200" height="290" rx="14" ry="14"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#showcaseClip)">
+    <rect width="1200" height="290" fill="url(#pBg)"/>
+
+    <!-- Tile 1: AMR / ROS2 -->
+    <g transform="translate(28, 26)">
+      <rect width="364" height="238" rx="12" fill="url(#tileBg)" stroke="#22D3EE" stroke-opacity="0.35" stroke-width="1.2"/>
+      <rect width="364" height="238" rx="12" fill="url(#cyanAura)"/>
+      <!-- Visual AMR Vector Artwork -->
+      <g transform="translate(182, 92)">
+        <!-- LiDAR scan rings -->
+        <circle r="58" fill="none" stroke="#22D3EE" stroke-opacity="0.18" stroke-dasharray="4,5"/>
+        <circle r="44" fill="none" stroke="#22D3EE" stroke-opacity="0.28">
+          <animate attributeName="r" values="26;58;26" dur="4s" repeatCount="indefinite"/>
+          <animate attributeName="stroke-opacity" values="0.65;0.05;0.65" dur="4s" repeatCount="indefinite"/>
+        </circle>
+        <!-- Scanning wedge -->
+        <path d="M 0 0 L 42 -28 A 50 50 0 0 1 42 28 Z" fill="#22D3EE" fill-opacity="0.14">
+          <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="6s" repeatCount="indefinite"/>
+        </path>
+        <!-- Wheels -->
+        <rect x="-42" y="-26" width="14" height="20" rx="3" fill="#1E293B" stroke="#38BDF8" stroke-width="1.3"/>
+        <rect x="28" y="-26" width="14" height="20" rx="3" fill="#1E293B" stroke="#38BDF8" stroke-width="1.3"/>
+        <rect x="-42" y="6" width="14" height="20" rx="3" fill="#1E293B" stroke="#38BDF8" stroke-width="1.3"/>
+        <rect x="28" y="6" width="14" height="20" rx="3" fill="#1E293B" stroke="#38BDF8" stroke-width="1.3"/>
+        <!-- Chassis -->
+        <rect x="-32" y="-32" width="64" height="64" rx="14" fill="#0F172A" stroke="#22D3EE" stroke-width="2"/>
+        <rect x="-22" y="-22" width="44" height="44" rx="9" fill="#1E293B" stroke="#334155" stroke-width="1"/>
+        <!-- LiDAR puck -->
+        <circle r="13" fill="#083344" stroke="#22D3EE" stroke-width="1.8"/>
+        <circle r="5" fill="#22D3EE"/>
+        <!-- Sensor points -->
+        <circle cx="-54" cy="-34" r="2.2" fill="#67E8F9"/>
+        <circle cx="62" cy="-18" r="2.2" fill="#67E8F9"/>
+        <circle cx="48" cy="40" r="2.2" fill="#67E8F9"/>
+        <circle cx="-46" cy="36" r="2.2" fill="#67E8F9"/>
+      </g>
+      <text x="182" y="182" text-anchor="middle" fill="#22D3EE" font-family="Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="1.4">ROBOTICS &amp; AUTONOMY</text>
+      <text x="182" y="204" text-anchor="middle" fill="#F8FAFC" font-family="'Segoe UI', Arial, sans-serif" font-size="16" font-weight="700">AMR Platform &amp; ROS2</text>
+      <text x="182" y="223" text-anchor="middle" fill="#94A3B8" font-family="Consolas, monospace" font-size="11">8+ Subsystems • 25% Faster Integration</text>
+    </g>
+
+    <!-- Tile 2: BMS & EV Charging -->
+    <g transform="translate(418, 26)">
+      <rect width="364" height="238" rx="12" fill="url(#tileBg)" stroke="#F59E0B" stroke-opacity="0.35" stroke-width="1.2"/>
+      <rect width="364" height="238" rx="12" fill="url(#amberAura)"/>
+      <!-- Visual BMS Vector Artwork -->
+      <g transform="translate(182, 92)">
+        <!-- PCB backing -->
+        <rect x="-78" y="-42" width="156" height="84" rx="10" fill="#0B1324" stroke="#F59E0B" stroke-width="1.6"/>
+        <!-- Trace lines -->
+        <path d="M -68 -18 H -46 M -68 0 H -46 M -68 18 H -46" stroke="#F59E0B" stroke-opacity="0.55" stroke-width="1.4"/>
+        <path d="M 46 -18 H 68 M 46 0 H 68 M 46 18 H 68" stroke="#22D3EE" stroke-opacity="0.55" stroke-width="1.4"/>
+        <!-- Battery Cell Bars -->
+        <g transform="translate(-44, -26)">
+          <rect x="0" y="0" width="20" height="52" rx="3" fill="#0F172A" stroke="#10B981" stroke-width="1.4"/>
+          <rect x="3" y="10" width="14" height="39" rx="1.5" fill="#10B981" fill-opacity="0.75"/>
+          <rect x="26" y="0" width="20" height="52" rx="3" fill="#0F172A" stroke="#10B981" stroke-width="1.4"/>
+          <rect x="29" y="13" width="14" height="36" rx="1.5" fill="#10B981" fill-opacity="0.72"/>
+          <rect x="52" y="0" width="20" height="52" rx="3" fill="#0F172A" stroke="#F59E0B" stroke-width="1.4"/>
+          <rect x="55" y="18" width="14" height="31" rx="1.5" fill="#F59E0B" fill-opacity="0.78"/>
+          <rect x="78" y="0" width="20" height="52" rx="3" fill="#0F172A" stroke="#22D3EE" stroke-width="1.4"/>
+          <rect x="81" y="7" width="14" height="42" rx="1.5" fill="#22D3EE" fill-opacity="0.75"/>
+        </g>
+        <!-- Lightning badge -->
+        <circle cx="0" cy="-42" r="13" fill="#451A03" stroke="#F59E0B" stroke-width="1.6"/>
+        <polygon points="2,-50 -5,-41 0,-41 -2,-34 5,-43 0,-43" fill="#FCD34D"/>
+        <!-- Bottom bus bar -->
+        <path d="M -60 54 L -35 54 L -28 48 H 28 L 35 54 H 60" fill="none" stroke="#F59E0B" stroke-width="1.5" stroke-opacity="0.75"/>
+        <circle cx="-60" cy="54" r="2.6" fill="#F59E0B"/>
+        <circle cx="60" cy="54" r="2.6" fill="#F59E0B"/>
+      </g>
+      <text x="182" y="182" text-anchor="middle" fill="#F59E0B" font-family="Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="1.4">SAFETY-CRITICAL FIRMWARE</text>
+      <text x="182" y="204" text-anchor="middle" fill="#F8FAFC" font-family="'Segoe UI', Arial, sans-serif" font-size="16" font-weight="700">EV BMS &amp; Charger Stack</text>
+      <text x="182" y="223" text-anchor="middle" fill="#94A3B8" font-family="Consolas, monospace" font-size="11">FreeRTOS • MISRA C • CAN FD • isoSPI</text>
+    </g>
+
+    <!-- Tile 3: Digital Twin & Vision -->
+    <g transform="translate(808, 26)">
+      <rect width="364" height="238" rx="12" fill="url(#tileBg)" stroke="#10B981" stroke-opacity="0.35" stroke-width="1.2"/>
+      <rect width="364" height="238" rx="12" fill="url(#greenAura)"/>
+      <!-- Visual Digital Twin + Vision Reticle -->
+      <g transform="translate(182, 92)">
+        <!-- Grid platform -->
+        <ellipse cx="0" cy="34" rx="76" ry="18" fill="none" stroke="#10B981" stroke-opacity="0.35" stroke-width="1.3"/>
+        <ellipse cx="0" cy="34" rx="48" ry="11" fill="#10B981" fill-opacity="0.08" stroke="#10B981" stroke-opacity="0.45" stroke-width="1"/>
+        <!-- Corner Vision Detection Brackets -->
+        <g stroke="#6EE7B7" stroke-width="2" fill="none" stroke-linecap="round">
+          <path d="M -56 -32 H -42 M -56 -32 V -18"/>
+          <path d="M 56 -32 H 42 M 56 -32 V -18"/>
+          <path d="M -56 26 H -42 M -56 26 V 12"/>
+          <path d="M 56 26 H 42 M 56 26 V 12"/>
+        </g>
+        <!-- Wireframe EV / Telemetry Curve -->
+        <path d="M -42 12 L -26 -14 H 12 L 28 2 L 42 12" fill="none" stroke="#10B981" stroke-width="2" stroke-linejoin="round"/>
+        <circle cx="-28" cy="14" r="10" fill="#064E3B" fill-opacity="0.6" stroke="#6EE7B7" stroke-width="1.8"/>
+        <circle cx="28" cy="14" r="10" fill="#064E3B" fill-opacity="0.6" stroke="#6EE7B7" stroke-width="1.8"/>
+        <!-- Telemetry Pulse Nodes -->
+        <path d="M -38 -24 H -12 L -4 -36 L 6 -16 L 14 -28 H 38" fill="none" stroke="#22D3EE" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+        <circle cx="-4" cy="-36" r="2.6" fill="#22D3EE">
+          <animate attributeName="opacity" values="1;0.3;1" dur="1.8s" repeatCount="indefinite"/>
+        </circle>
+        <circle cx="14" cy="-28" r="2.6" fill="#6EE7B7">
+          <animate attributeName="opacity" values="0.3;1;0.3" dur="1.8s" repeatCount="indefinite"/>
+        </circle>
+      </g>
+      <text x="182" y="182" text-anchor="middle" fill="#10B981" font-family="Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="1.4">TELEMETRY &amp; EDGE VISION</text>
+      <text x="182" y="204" text-anchor="middle" fill="#F8FAFC" font-family="'Segoe UI', Arial, sans-serif" font-size="16" font-weight="700">Digital Twin &amp; Edge AI</text>
+      <text x="182" y="223" text-anchor="middle" fill="#94A3B8" font-family="Consolas, monospace" font-size="11">EV Health • OpenCV / YOLO • Modbus</text>
+    </g>
+
+    <rect x="1" y="1" width="1198" height="288" rx="13" ry="13" fill="none" stroke="#334155" stroke-opacity="0.6" stroke-width="1.2"/>
+  </g>
+</svg>
